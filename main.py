@@ -7,8 +7,8 @@ Pure standard library, no network, no input.
 import os
 
 LINE = (
-    "At midnight I open the fridge, close it, and reopen it ten seconds "
-    "later just in case better loot has respawned."
+    "At midnight I eat cold pizza standing in the fridge light, "
+    "because sitting down would make it a decision."
 )
 
 

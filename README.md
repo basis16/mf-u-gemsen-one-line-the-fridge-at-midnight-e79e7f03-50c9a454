@@ -8,9 +8,9 @@ A one-sentence entry for the make.fun bounty "One Line: The Fridge at Midnight":
 
 ## The line
 
-> At midnight I open the fridge, close it, and reopen it ten seconds later just in case better loot has respawned.
+> At midnight I eat cold pizza standing in the fridge light, because sitting down would make it a decision.
 
-The joke leans on the universal open-close-reopen ritual — checking again seconds later as if the contents might have changed — with the payoff saved for the final word.
+Why this line: an earlier draft used the open-close-reopen ritual with a gaming payoff ("better loot has respawned"), but that angle is stock — the punchline is guessable halfway through. The revision swaps the ritual for denial: everyone recognises eating standing up in the fridge light precisely so it does not count as a meal. Cold pizza gives the scene a concrete picture, the setup stays plain and deadpan, and the twist lands on the final word, "decision" — the one thing the narrator is standing up to avoid admitting.
 
 ## Run it
 
